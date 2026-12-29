@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiangweiken22-cmd/arkhe-coplay/actions/workflows/ci.yml"><img src="https://github.com/jiangweiken22-cmd/arkhe-coplay/actions/workflows/ci.yml/badge.svg" alt="CI 状态" /></a>
-  <a href="https://github.com/jiangweiken22-cmd/arkhe-coplay/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-ea752e.svg" alt="Release v1.0.0" /></a>
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/?lang=zh"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E5%B1%95%E6%98%A0-%E4%B8%AD%E8%8B%B1%E5%8F%8C%E8%AF%AD%201080p-ea752e.svg" alt="在线双语视频演示" /></a>
+  <a href="https://github.com/Arkhe-Youth/arkhe-coplay/actions/workflows/ci.yml"><img src="https://github.com/Arkhe-Youth/arkhe-coplay/actions/workflows/ci.yml/badge.svg" alt="CI 状态" /></a>
+  <a href="https://github.com/Arkhe-Youth/arkhe-coplay/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-ea752e.svg" alt="Release v1.0.0" /></a>
+  <a href="https://arkhe-youth.github.io/arkhe-coplay/?lang=zh"><img src="https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%A7%86%E9%A2%91%E5%B1%95%E6%98%A0-%E4%B8%AD%E8%8B%B1%E5%8F%8C%E8%AF%AD%201080p-ea752e.svg" alt="在线双语视频演示" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/开源协议-MIT-1f8a5b.svg" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/依赖与内置作品-100%25%20商业友好（零%20GPL）-1f8a5b.svg" alt="零 GPL" />
   <img src="https://img.shields.io/badge/自动化测试-84%2F84%20Vitest%20全部通过-1f8a5b.svg" alt="84/84 通过" />
@@ -23,7 +23,7 @@
 
 ## 产品实机演示视频
 
-点击下方封面可打开 [GitHub Pages 双语在线播放页](https://jiangweiken22-cmd.github.io/arkhe-coplay/)（支持浏览器 HTTP Range 流式加载与章节时间点跳转），也可从 [GitHub Release `v1.0.0`](https://github.com/jiangweiken22-cmd/arkhe-coplay/releases/tag/v1.0.0) 直接下载 `1920×1080` MP4 文件。
+点击下方封面可打开 [GitHub Pages 双语在线播放页](https://arkhe-youth.github.io/arkhe-coplay/)（支持浏览器 HTTP Range 流式加载与章节时间点跳转），也可从 [GitHub Release `v1.0.0`](https://github.com/Arkhe-Youth/arkhe-coplay/releases/tag/v1.0.0) 直接下载 `1920×1080` MP4 文件。
 
 <table>
   <tr>
@@ -32,13 +32,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/?lang=zh">
+      <a href="https://arkhe-youth.github.io/arkhe-coplay/?lang=zh">
         <img src="./docs/media/video-cover-zh.jpg" alt="在线观看源创 ArkheCoplay 中文实机演示 (07:52)" width="100%" />
       </a>
       <p align="center">
-        <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/?lang=zh"><strong>在线流式观看（含章节跳转）</strong></a>
+        <a href="https://arkhe-youth.github.io/arkhe-coplay/?lang=zh"><strong>在线流式观看（含章节跳转）</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/jiangweiken22-cmd/arkhe-coplay/releases/download/v1.0.0/ArkheCoplay-Overview-ZH.mp4"><strong>下载 1080p MP4 (76 MB)</strong></a>
+        <a href="https://github.com/Arkhe-Youth/arkhe-coplay/releases/download/v1.0.0/ArkheCoplay-Overview-ZH.mp4"><strong>下载 1080p MP4 (76 MB)</strong></a>
       </p>
       <p>
         <strong>章节时间点 (<code>07:52</code>)：</strong>
@@ -55,13 +55,13 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/?lang=en">
+      <a href="https://arkhe-youth.github.io/arkhe-coplay/?lang=en">
         <img src="./docs/media/video-cover-en.jpg" alt="Watch ArkheCoplay English walkthrough (09:28)" width="100%" />
       </a>
       <p align="center">
-        <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/?lang=en"><strong>Watch online (streaming + chapters)</strong></a>
+        <a href="https://arkhe-youth.github.io/arkhe-coplay/?lang=en"><strong>Watch online (streaming + chapters)</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/jiangweiken22-cmd/arkhe-coplay/releases/download/v1.0.0/ArkheCoplay-Overview-EN.mp4"><strong>Download 1080p MP4 (94 MB)</strong></a>
+        <a href="https://github.com/Arkhe-Youth/arkhe-coplay/releases/download/v1.0.0/ArkheCoplay-Overview-EN.mp4"><strong>Download 1080p MP4 (94 MB)</strong></a>
       </p>
       <p>
         <strong>Chapters (<code>09:28</code>):</strong>
@@ -139,7 +139,7 @@
 
 ## 与 Arkhe 系列项目的关系
 
-源创（ArkheCoplay）直接承接 [源点少年 · ArkheCamp](https://github.com/jiangweiken22-cmd/arkhe-camp)（1,060+ 双语开源课程、9 个零 API 浏览器实验室与离线造物台）产出的 `.HTML`/`.ZIP` 微应用与小游戏，以及经 [源策 · ArkheOS](https://github.com/jiangweiken22-cmd/arkhe-os) 完成风险与财务校验后的上线项目：
+源创（ArkheCoplay）直接承接 [源点少年 · ArkheCamp](https://github.com/Arkhe-Youth/arkhe-camp)（1,060+ 双语开源课程、9 个零 API 浏览器实验室与离线造物台）产出的 `.HTML`/`.ZIP` 微应用与小游戏，以及经 [源策 · ArkheOS](https://github.com/Arkhe-Youth/arkhe-os) 完成风险与财务校验后的上线项目：
 
 1. **在 ArkheCamp 学习并造出原型**：学习者与独立开发者按 5 行微规格完成实战，导出可运行的单文件 HTML5 游戏或 AI 微应用。
 2. **在 ArkheOS 完成投前压力测试**：在投入资金前核验合规硬否决项、定价策略与五币种现金流止损线。
@@ -330,9 +330,9 @@ npm run build   # 前端生产包、PWA 资源与 Node 服务端产物编译（d
 
 | 项目 | 主要功能 | 适用人群与场景 | 开源协议 |
 | :--- | :--- | :--- | :--- |
-| **[源策 · ArkheOS](https://github.com/jiangweiken22-cmd/arkhe-os)** | 多顾问商业方案推演、一票否决规则、实时白板/语音/屏幕协同、盲投与多币种财务测算 | 创业者、一人公司（OPC）经营者、小型团队、远程成人跨境商业咨询与商业辅导 | MIT |
-| **[源点少年 · ArkheCamp](https://github.com/jiangweiken22-cmd/arkhe-camp)** | 1,060+ 双语开源课程（7 大支柱 × 12 大学部）、9 个零 API 浏览器实验室、DeepTutor 双循环、OpenMAIC 六幕课堂、离线造物台作品导出与博士团队真人后台老师 | 线上线下结合的 Arkhe Youth 孵化营（9-18 岁），同时支持远程成人 AI 教学与实践、AI 教育出海、OPC 商业辅导与跨境商业咨询 | MIT + CC-BY-4.0 |
-| **[源创 · ArkheCoplay](https://github.com/jiangweiken22-cmd/arkhe-coplay)** *（本仓库）* | 网页游戏与微应用开发上传、30 秒沙箱试玩与月度通行证、互推流量池与 5% 二维码推广分成、试玩悬赏、阶段众筹、`10000-bps` 四角色分账、系列 IP 孵化、品牌命题赞助与作品派生改编 | 独立游戏与微应用开发者、试玩评测玩家、开发协作者、品牌赞助方 | MIT |
+| **[源策 · ArkheOS](https://github.com/Arkhe-Youth/arkhe-os)** | 多顾问商业方案推演、一票否决规则、实时白板/语音/屏幕协同、盲投与多币种财务测算 | 创业者、一人公司（OPC）经营者、小型团队、远程成人跨境商业咨询与商业辅导 | MIT |
+| **[源点少年 · ArkheCamp](https://github.com/Arkhe-Youth/arkhe-camp)** | 1,060+ 双语开源课程（7 大支柱 × 12 大学部）、9 个零 API 浏览器实验室、DeepTutor 双循环、OpenMAIC 六幕课堂、离线造物台作品导出与博士团队真人后台老师 | 线上线下结合的 Arkhe Youth 孵化营（9-18 岁），同时支持远程成人 AI 教学与实践、AI 教育出海、OPC 商业辅导与跨境商业咨询 | MIT + CC-BY-4.0 |
+| **[源创 · ArkheCoplay](https://github.com/Arkhe-Youth/arkhe-coplay)** *（本仓库）* | 网页游戏与微应用开发上传、30 秒沙箱试玩与月度通行证、互推流量池与 5% 二维码推广分成、试玩悬赏、阶段众筹、`10000-bps` 四角色分账、系列 IP 孵化、品牌命题赞助与作品派生改编 | 独立游戏与微应用开发者、试玩评测玩家、开发协作者、品牌赞助方 | MIT |
 
 ---
 
