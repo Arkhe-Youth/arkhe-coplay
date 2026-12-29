@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jiangweiken22-cmd/arkhe-coplay/actions/workflows/ci.yml"><img src="https://github.com/jiangweiken22-cmd/arkhe-coplay/actions/workflows/ci.yml/badge.svg" alt="CI Status" /></a>
-  <a href="https://github.com/jiangweiken22-cmd/arkhe-coplay/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-ea752e.svg" alt="Release v1.0.0" /></a>
-  <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/"><img src="https://img.shields.io/badge/Video%20Showcase-EN%20%26%20%E4%B8%AD%E6%96%87%201080p-ea752e.svg" alt="Online Bilingual Video Walkthrough" /></a>
+  <a href="https://github.com/Arkhe-Youth/arkhe-coplay/actions/workflows/ci.yml"><img src="https://github.com/Arkhe-Youth/arkhe-coplay/actions/workflows/ci.yml/badge.svg" alt="CI Status" /></a>
+  <a href="https://github.com/Arkhe-Youth/arkhe-coplay/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-ea752e.svg" alt="Release v1.0.0" /></a>
+  <a href="https://arkhe-youth.github.io/arkhe-coplay/"><img src="https://img.shields.io/badge/Video%20Showcase-EN%20%26%20%E4%B8%AD%E6%96%87%201080p-ea752e.svg" alt="Online Bilingual Video Walkthrough" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-1f8a5b.svg" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/Dependencies%20%26%20Samples-100%25%20Permissive%20(Zero%20GPL)-1f8a5b.svg" alt="Zero GPL" />
   <img src="https://img.shields.io/badge/Automated%20Tests-84%2F84%20Vitest%20Passing-1f8a5b.svg" alt="84/84 Tests Passing" />
@@ -23,7 +23,7 @@
 
 ## Product walkthrough videos
 
-Click either cover below to open the [online video player](https://jiangweiken22-cmd.github.io/arkhe-coplay/) with HTTP Range streaming and chapter timestamps, or download the `1920×1080` MP4 files from [GitHub Release `v1.0.0`](https://github.com/jiangweiken22-cmd/arkhe-coplay/releases/tag/v1.0.0).
+Click either cover below to open the [online video player](https://arkhe-youth.github.io/arkhe-coplay/) with HTTP Range streaming and chapter timestamps, or download the `1920×1080` MP4 files from [GitHub Release `v1.0.0`](https://github.com/Arkhe-Youth/arkhe-coplay/releases/tag/v1.0.0).
 
 <table>
   <tr>
@@ -32,13 +32,13 @@ Click either cover below to open the [online video player](https://jiangweiken22
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/?lang=en">
+      <a href="https://arkhe-youth.github.io/arkhe-coplay/?lang=en">
         <img src="./docs/media/video-cover-en.jpg" alt="Watch ArkheCoplay English walkthrough (09:28)" width="100%" />
       </a>
       <p align="center">
-        <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/?lang=en"><strong>Watch online (streaming + chapters)</strong></a>
+        <a href="https://arkhe-youth.github.io/arkhe-coplay/?lang=en"><strong>Watch online (streaming + chapters)</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/jiangweiken22-cmd/arkhe-coplay/releases/download/v1.0.0/ArkheCoplay-Overview-EN.mp4"><strong>Download 1080p MP4 (94 MB)</strong></a>
+        <a href="https://github.com/Arkhe-Youth/arkhe-coplay/releases/download/v1.0.0/ArkheCoplay-Overview-EN.mp4"><strong>Download 1080p MP4 (94 MB)</strong></a>
       </p>
       <p>
         <strong>Chapters (<code>09:28</code>):</strong>
@@ -55,13 +55,13 @@ Click either cover below to open the [online video player](https://jiangweiken22
       </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/?lang=zh">
+      <a href="https://arkhe-youth.github.io/arkhe-coplay/?lang=zh">
         <img src="./docs/media/video-cover-zh.jpg" alt="在线观看源创 ArkheCoplay 中文实机演示 (07:52)" width="100%" />
       </a>
       <p align="center">
-        <a href="https://jiangweiken22-cmd.github.io/arkhe-coplay/?lang=zh"><strong>在线流式观看（含章节跳转）</strong></a>
+        <a href="https://arkhe-youth.github.io/arkhe-coplay/?lang=zh"><strong>在线流式观看（含章节跳转）</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/jiangweiken22-cmd/arkhe-coplay/releases/download/v1.0.0/ArkheCoplay-Overview-ZH.mp4"><strong>下载 1080p MP4 (76 MB)</strong></a>
+        <a href="https://github.com/Arkhe-Youth/arkhe-coplay/releases/download/v1.0.0/ArkheCoplay-Overview-ZH.mp4"><strong>下载 1080p MP4 (76 MB)</strong></a>
       </p>
       <p>
         <strong>章节时间点 (<code>07:52</code>)：</strong>
@@ -139,7 +139,7 @@ One-click remix & new creators ◄─ Brand-sponsored contests ◄─ Series IP 
 
 ## How it fits into Arkhe
 
-ArkheCoplay is the publishing, distribution, and revenue-splitting layer of the three open-source Arkhe repositories. It directly accepts `.HTML` and `.ZIP` micro-apps or web games built during coursework and studio sprints in [ArkheCamp](https://github.com/jiangweiken22-cmd/arkhe-camp) (1,060+ courses, 9 zero-API browser AI labs, and offline Build Bench) and reviewed for unit economics and legal risk in [ArkheOS](https://github.com/jiangweiken22-cmd/arkhe-os):
+ArkheCoplay is the publishing, distribution, and revenue-splitting layer of the three open-source Arkhe repositories. It directly accepts `.HTML` and `.ZIP` micro-apps or web games built during coursework and studio sprints in [ArkheCamp](https://github.com/Arkhe-Youth/arkhe-camp) (1,060+ courses, 9 zero-API browser AI labs, and offline Build Bench) and reviewed for unit economics and legal risk in [ArkheOS](https://github.com/Arkhe-Youth/arkhe-os):
 
 1. **Build & Learn in ArkheCamp**: Learners and OPC builders draft a 5-line micro-spec, complete browser AI labs, and export a working single-file HTML5 game or AI micro-app.
 2. **Stress-Test in ArkheOS**: Founders verify compliance vetoes, pricing, and 5-currency cashflow stop-loss caps before spending launch budget.
@@ -335,9 +335,9 @@ npm run build   # Vite client bundle, PWA assets, and Node server bundle (dist/b
 
 | Repository | Function | Primary users | License |
 | :--- | :--- | :--- | :--- |
-| **[ArkheOS · 源策](https://github.com/jiangweiken22-cmd/arkhe-os)** | Multi-advisor business plan evaluation, hard veto rules, live whiteboard/voice/screen rooms, blind voting, and multi-currency financial calculators | Founders, solo OPC builders, small teams, remote adult business consulting | MIT |
-| **[ArkheCamp · 源点少年](https://github.com/jiangweiken22-cmd/arkhe-camp)** | 1,060+ bilingual courses (7 pillars x 12 departments), 9 zero-API browser AI labs, DeepTutor dual-loop, OpenMAIC 6-scene classroom, offline Build Bench exports, and a PhD-level human mentor desk | Hybrid Arkhe Youth incubation camp (ages 9 to 18), remote adult AI teaching and practice, international AI education, OPC coaching, and cross-border consulting | MIT + CC-BY-4.0 |
-| **[ArkheCoplay · 源创](https://github.com/jiangweiken22-cmd/arkhe-coplay)** *(this repo)* | Publishing, 30s sandbox trials, monthly passes, shared referral traffic, 60s playtest bounties, milestone crowdfunding, `10000-bps` 4-role splits, series IP incubation, brand contests, and one-click remixing | Indie game and micro-app developers, playtesters, collaborators, brand sponsors | MIT |
+| **[ArkheOS · 源策](https://github.com/Arkhe-Youth/arkhe-os)** | Multi-advisor business plan evaluation, hard veto rules, live whiteboard/voice/screen rooms, blind voting, and multi-currency financial calculators | Founders, solo OPC builders, small teams, remote adult business consulting | MIT |
+| **[ArkheCamp · 源点少年](https://github.com/Arkhe-Youth/arkhe-camp)** | 1,060+ bilingual courses (7 pillars x 12 departments), 9 zero-API browser AI labs, DeepTutor dual-loop, OpenMAIC 6-scene classroom, offline Build Bench exports, and a PhD-level human mentor desk | Hybrid Arkhe Youth incubation camp (ages 9 to 18), remote adult AI teaching and practice, international AI education, OPC coaching, and cross-border consulting | MIT + CC-BY-4.0 |
+| **[ArkheCoplay · 源创](https://github.com/Arkhe-Youth/arkhe-coplay)** *(this repo)* | Publishing, 30s sandbox trials, monthly passes, shared referral traffic, 60s playtest bounties, milestone crowdfunding, `10000-bps` 4-role splits, series IP incubation, brand contests, and one-click remixing | Indie game and micro-app developers, playtesters, collaborators, brand sponsors | MIT |
 
 ---
 
